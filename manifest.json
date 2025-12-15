@@ -1,0 +1,9 @@
+{
+  "name": "Bookmark Manager",
+  "short_name": "Bookmarks",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#22c55e",
+  "icons": []
+}
